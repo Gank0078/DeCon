@@ -61,12 +61,7 @@ Our code of DAC is based on the implementation of FixMatch. We thank the authors
 ## Citation
 For journal version: 
 ```
-@article{gan2024boosting,
-  title={Decoupling and Converging: Sailing Through Unknown Unlabeled Distributions in Long-Tailed Semi-Supervised Learning},
-  author={Gan, Kai and Wei, Tong and Zhang, Min-Ling},
-  journal={arXiv preprint arXiv:2406.13187},
-  year={2024}
-}
+TBD
 ```
 For conference version: 
 ```
