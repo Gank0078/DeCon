@@ -1,4 +1,4 @@
-# BOAT
+# DAC
 
 This is PyTorch implementation of [Decoupling and Converging: Sailing Through Unknown Unlabeled Distributions in Long-Tailed Semi-Supervised Learning](https://github.com/Gank0078/DAC). Our conference paper published in CVPR 2023 is available at [ACR](https://openaccess.thecvf.com/content/CVPR2023/papers/Wei_Towards_Realistic_Long-Tailed_Semi-Supervised_Learning_Consistency_Is_All_You_Need_CVPR_2023_paper.pdf).
 
@@ -26,7 +26,7 @@ datasets
 
 ## Usage
 
-Train our proposed BOAT for different settings.
+Train our proposed DAC for different settings.
 
 For CIFAR-10:
 
@@ -56,13 +56,13 @@ python train.py --dataset cifar100 --num-max 50 --num-max-u 400 --arch wideresne
 
 ## Acknowledge
 
-Our code of BOAT is based on the implementation of FixMatch. We thank the authors of the [FixMatch](https://github.com/kekmodel/FixMatch-pytorch) for making their code available to the public.
+Our code of DAC is based on the implementation of FixMatch. We thank the authors of the [FixMatch](https://github.com/kekmodel/FixMatch-pytorch) for making their code available to the public.
 
 ## Citation
 For journal version: 
 ```
 @article{gan2024boosting,
-  title={Boosting Consistency in Dual Training for Long-Tailed Semi-Supervised Learning},
+  title={Decoupling and Converging: Sailing Through Unknown Unlabeled Distributions in Long-Tailed Semi-Supervised Learning},
   author={Gan, Kai and Wei, Tong and Zhang, Min-Ling},
   journal={arXiv preprint arXiv:2406.13187},
   year={2024}
